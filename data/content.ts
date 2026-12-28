@@ -11,7 +11,7 @@ export const personal = {
   title: "Builder & Engineer",
 
   // 2–4 sentences about yourself. Keep it personal.
-  bio: "I'm a computer science student at UC Santa Barbara, passionate about building products that solve real problems, especially at the intersection of technology, media, and human connection. This summer I interned on AllTrails’ Android Core Services team, and I’m currently building Rhome, a platform for sharing and discovering trusted media recs from friends. I love learning new technologies, exploring the outdoors, and playing piano in my free time.",
+  bio: "I'm a computer science student at UC Santa Barbara, passionate about building products that solve real problems, especially at the intersection of technology, media, and human connection. This past summer I interned on AllTrails’ Android Core Services team, and I co-founded Rhome, a platform for sharing and discovering trusted media recs from friends. I love learning new technologies, exploring the outdoors, and playing piano in my free time.",
 
   location: "Santa Barbara / Bay Area",
   email: "rohan.ved.nihalani@gmail.com",
@@ -37,15 +37,6 @@ export const interests: string[] = [
 
 // ─── CURRENTLY BUILDING ───────────────────────
 export const building = [
-  {
-    name: "Rhome",
-    role: "Co-Founder",
-    description:
-      "A social recommendation app live on the App Store and Google Play, built with React Native, Go/Gin, and DynamoDB on AWS. 1,500+ users, 5,000+ curated recommendations, and 50+ releases.",
-    tags: ["Go", "Gin", "React Native", "AWS", "DynamoDB", "Python"],
-    link: "https://rhomeapp.com", // add URL when ready
-    status: "Active" as const,
-  },
   {
     name: "Daily Nexus App",
     role: "Lead Mobile Developer",
@@ -73,12 +64,22 @@ export const experience = [
   {
     company: "Rhome",
     role: "Co-Founder & Lead Engineer",
-    dates: "Aug 2024 – Present",
+    dates: "Aug 2024 – Dec 2026",
     location: "San Francisco Bay Area",
     bullets: [
-      "Built and shipped a social recommendation app from zero to the App Store and Google Play, owning the React Native client, Go/Gin API, DynamoDB data model, and AWS infrastructure; grew to 1,500+ users and 5,000+ curated recommendations across 50+ releases driven by user interviews and in-app feedback.",
-      "Modeled a read-heavy social graph in DynamoDB with a single-table design keyed to the app’s core access patterns, keeping each feed load to one query as the recommendation set grew past 5,000 items.",
-      "Built a Python ranking service with scikit-learn that surfaces recommendations by graph-proximity and curation overlap rather than engagement.",
+      "Built and shipped a social recommendation app from zero to the App Store and Google Play, owning the React Native client, Go/Gin API, DynamoDB data model, and AWS infrastructure; grew it to 1,500+ users and 5,000+ curated recommendations across 50+ releases driven by user interviews and in-app feedback.",
+      "Modeled a read-heavy social graph in DynamoDB with a single-table design keyed to the app’s core access patterns, kept each feed load to one query as the recommendation set grew past 5,000 items.",
+      "Built a Python ranking service with scikit-learn that surfaced recommendations by graph-proximity and curation overlap rather than engagement.",
+    ],
+  },
+  {
+    company: "ACM.Industry",
+    role: "Technical Executive",
+    dates: "Jun 2025 – Present",
+    location: "Santa Barbara, CA",
+    bullets: [
+      "Oversee technical strategy and code quality for student consulting teams delivering software to clients including RTX, Turing, CrossnoKaye, and Unwrap AI.",
+      "Led a 5-person team building ORAS (Order & Receiving Automation System) for IV Outfitters — a full-stack procurement and CRM platform using Next.js, FastAPI, and PostgreSQL that automates purchase orders, shipment tracking, and warehouse receiving, reducing manual processing time by 50%.",
     ],
   },
   {
@@ -89,16 +90,6 @@ export const experience = [
     bullets: [
       "Building the first mobile news app for UCSB’s 25,000-student community, delivering real-time articles and push notifications from the campus newspaper.",
       "Developed a custom middleware layer to transform legacy CMS data into a unified JSON API, enabling fast content delivery across iOS and Android.",
-    ],
-  },
-  {
-    company: "ACM.Industry",
-    role: "Technical Executive",
-    dates: "Jun 2025 – Jun 2026",
-    location: "Santa Barbara, CA",
-    bullets: [
-      "Oversaw technical strategy and code quality for student consulting teams delivering software to clients including RTX, Turing, CrossnoKaye, and Unwrap AI.",
-      "Led a 5-person team building ORAS (Order & Receiving Automation System) for IV Outfitters — a full-stack procurement and CRM platform using Next.js, FastAPI, and PostgreSQL that automates purchase orders, shipment tracking, and warehouse receiving, reducing manual processing time by 50%.",
     ],
   },
   {
